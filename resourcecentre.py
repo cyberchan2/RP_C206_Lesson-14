@@ -12,7 +12,12 @@ l = [
     ["L002", "ASUS Vivobook", "Yes", ""],
     ["L003", "HP Pavilion Plus 14", "Yes", ""],
 ]
-
+MENU_MIN = 0 
+MENU_MAX = 5 
+TYPE_CAMERA = 1 
+TYPE_LAPTOP = 2 
+AVAILABLE = "Yes" 
+LOANED = "No"
 
 def menu():
     x = -1
@@ -26,7 +31,7 @@ def menu():
         print("4. Return item")
         print("0. Quit")
         x = int(input("Enter your choice >"))
-        if not 0 <= x <= 5:
+        while not MENU_MIN <= x <= MENU_MAX:
             print("Invalid choice, please enter again.\n")
     return x
 
